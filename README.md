@@ -3,6 +3,8 @@
 **I build AI agents that run real workflows, with the evals and guardrails that make them safe to rely on.**
 I take a customer problem, build the agent at the center of the workflow, and measure whether it works.
 
+🎓 Master's student at MIT Sloan and HEC Paris, with strategy and finance internships at CVA, Advancy and Schneider Electric.
+
 ## Selected work (strongest first)
 | | Project | What it is |
 |---|---|---|

@@ -5,7 +5,7 @@ I take a customer problem, build the agent at the center of the workflow, and me
 
 🎓 Master's student at MIT Sloan and HEC Paris, with strategy and finance internships at CVA, Advancy and Schneider Electric.
 
-## Selected work (strongest first)
+## Selected work
 | | Project | What it is |
 |---|---|---|
 | 🎧 | **[FirstCall](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md)** · [live](https://firstcall-psi.vercel.app) | Cuts call-center transfers: root-cause diagnosis, a sourced business case, and an AI practice agent (AI customer, copilot, debriefs) with PII redaction, schema-checked output and a daily cost cap. Pilot readout is simulated. Built in one day. |

@@ -1,28 +1,76 @@
-# Hi, I'm Charles 👋
+# Charles Bingaman
 
-**I build AI agents that run real workflows, with the evals and guardrails that make them safe to rely on.**
-I take a customer problem, build the agent at the center of the workflow, and measure whether it works.
+I design and build software with AI in it, and I set the limits that decide what the AI may do. I am a master's student at MIT Sloan and HEC Paris, with internships in strategy at CVA and Advancy and in finance at Schneider Electric.
 
-🎓 Master's student at MIT Sloan and HEC Paris, with strategy and finance internships at CVA, Advancy and Schneider Electric.
+[charlesbingaman.com](https://charlesbingaman.com) · [Photography](https://charlesbingaman.com/photography) · [All case studies](https://github.com/charlesbingaman/portfolio)
 
 ## Selected work
-| | Project | What it is |
-|---|---|---|
-| 💸 | **[PayUp](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md)** · [live](https://yopayup.com) | Shared expenses split right in 162 currencies, from a sentence or a receipt photo. An AI assistant can run it through 17 MCP tools, and none of them can settle a debt. |
-| 🎛️ | **[Clickstop](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md)** · [code](https://github.com/charlesbingaman/clickstop) | A whole photo studio in one native Mac app: camera control by cable and Wi-Fi (Canon EOS today, more brands coming soon), an encrypted remote for any phone, client screens, voice, culling at 5 ms a photo. Everything runs on the device, with no server. 50,000 lines of Swift, more than 580 tests. |
-| 🎧 | **[FirstCall](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md)** · [live](https://firstcall-psi.vercel.app) | Cuts call-center transfers: root-cause diagnosis, a sourced business case, and an AI practice agent (AI customer, copilot, debriefs) with PII redaction, schema-checked output and a daily cost cap. Pilot readout is simulated. Built in one day. |
-| 🗄️ | **[Vero](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md)** · [live](https://myown.life) | A personal archive that files itself and gives AI agents seven read-only MCP tools, with a privacy boundary that keeps vaulted documents out of reach. |
-| 🤝 | **[Kindred](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md)** · [live](https://kindred-seven-gold.vercel.app) | Hackathon project: volunteer once, qualify everywhere, with AI shift matching under a hard daily budget. Built in two days. |
-| 📷 | **[charlesbingaman.com](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md)** · [live](https://charlesbingaman.com) | My personal site, photography portfolio and client delivery, all run from one admin. The personal site went live in five days, built by a lead agent managing worker and reviewer agents, with location privacy enforced in the pipeline. |
-| 🛠️ | **[Hackathon template](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md)** | One command turns an idea and a team list into a live, secure, multi-person app. |
-| 🌙 | **[What's the Move Boston](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md)** · [live](https://whatsthemoveboston.com) | Hackathon project: group plans for tonight, built by an 8-person team in 90 minutes. |
 
-All case studies: **[portfolio](https://github.com/charlesbingaman/portfolio)**. Code for private projects is available on request.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md"><img src="img/covers/payup.jpg" width="100%" alt="A paper receipt with a handwritten tip, next to a phone showing what each friend owes"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md">PayUp</a></h3>
+<p>Splits the bill, tip included.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md">Case study</a> · <a href="https://yopayup.com">Live</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Clickstop</a></h3>
+<p>The whole photo studio on one Mac.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md"><img src="img/covers/firstcall.jpg" width="100%" alt="A practice call scored 86, above a blue call-center headset"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">FirstCall</a></h3>
+<p>Practice for hard customer calls.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">Case study</a> · <a href="https://firstcall-psi.vercel.app">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md"><img src="img/covers/vero.jpg" width="100%" alt="The app's daily page above an open file drawer with paper tabs"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md">Vero</a></h3>
+<p>A private archive my AI agents can read.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md">Case study</a> · <a href="https://myown.life">Live, private</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md"><img src="img/covers/kindred.jpg" width="100%" alt="A screen saying Food Safety earned, above an enamel medal"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md">Kindred</a></h3>
+<p>Train once, volunteer at several charities.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md">Case study</a> · <a href="https://kindred-seven-gold.vercel.app">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md"><img src="img/covers/photo-site.jpg" width="100%" alt="My career list above a light table with landscape prints and a loupe"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">My sites</a></h3>
+<p>Two websites, one photo library.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">Case study</a> · <a href="https://charlesbingaman.com">Live</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md"><img src="img/covers/hackathon-template.jpg" width="100%" alt="A dark app screen above a tray of machined blue blocks"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md">Hackathon template</a></h3>
+<p>A safe start for a group app.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md">Case study</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md"><img src="img/covers/whatsthemove.jpg" width="100%" alt="A group plan with votes above a night model of central Boston"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md">What's the Move Boston</a></h3>
+<p>Decide what to do tonight.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md">Case study</a> · <a href="https://whatsthemoveboston.com">Live demo</a></p>
+</td>
+</tr>
+</table>
+
+<sub>The screens are the real apps, with demo data or my own photos. The objects under them are 3D renders. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
 
 ## How I work
-- **Agents with evals and guardrails.** Schema-checked output, fallbacks, spend caps before every model call, and test sets that gate changes.
-- **Private by design.** Powerful tools joined together, with processing on the device wherever it can be, and narrow, checked access where it can't.
-- **Honest numbers.** Fictional data and simulated results are labeled as such.
-- **Built with Claude Code,** from the business problem to a live product, often as a lead agent coordinating workers and an independent reviewer.
 
-📫 [charlesbingaman.com](https://charlesbingaman.com) · 📷 [photography](https://www.charlesbingaman.com)
+- **People keep the last word.** In PayUp, Claude can file an expense but cannot settle a debt. On my website it can edit a draft but cannot publish it.
+- **Data stays close.** Clickstop does all of its work on the Mac. Vero does use cloud models, so fixed rules hold back passports and tax forms before any model sees a file.
+- **The rules have tests.** One of PayUp's tests fails if any of Claude's tools could settle a debt.
+- **Demo data is labeled,** and each case study lists what I have not proven.
+- **I build with Claude Code.** I decide what to make, how it should behave and when it is good enough to ship.

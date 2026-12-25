@@ -10,43 +10,53 @@ I design and build software with AI in it, and I set the limits that decide what
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md"><img src="img/covers/payup.jpg" width="100%" alt="A paper receipt with a handwritten tip, next to a phone showing what each friend owes"></a>
+</td>
+<td width="50%" valign="middle">
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md">PayUp</a></h3>
 <p>Splits the bill, tip included.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md">Case study</a> · <a href="https://yopayup.com">Live</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Clickstop</a></h3>
 <p>The whole photo studio on one Mac.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md"><img src="img/covers/firstcall.jpg" width="100%" alt="A practice call scored 86, above a blue call-center headset"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">FirstCall</a></h3>
 <p>Practice for hard customer calls.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">Case study</a> · <a href="https://firstcall-psi.vercel.app">Live demo</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md"><img src="img/covers/vero.jpg" width="100%" alt="The app's daily page above an open file drawer with paper tabs"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md">Vero</a></h3>
 <p>A private archive my AI agents can read.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md">Case study</a> · <a href="https://myown.life">Live, private</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md"><img src="img/covers/kindred.jpg" width="100%" alt="A screen saying Food Safety earned, above an enamel medal"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md">Kindred</a></h3>
 <p>Train once, volunteer at several charities.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md">Case study</a> · <a href="https://kindred-seven-gold.vercel.app">Live demo</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md"><img src="img/covers/photo-site.jpg" width="100%" alt="My career list above a light table with landscape prints and a loupe"></a>
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">My sites</a></h3>
-<p>Two websites, one photo library.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">Case study</a> · <a href="https://charlesbingaman.com">Live</a></p>
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md"><img src="img/covers/photo-site.jpg" width="100%" alt="A photo library grouped by day, above a light table with landscape prints and a loupe"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">Photo library</a></h3>
+<p>Finds, maps and delivers my photos.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">Case study</a> · <a href="https://charlesbingaman.com/photography">Live</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/personal-site.md"><img src="img/covers/personal-site.jpg" width="100%" alt="My career list above a landscape of cut paper with pins joined by a red thread"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/personal-site.md">Personal site</a></h3>
+<p>Who I am, in one scroll.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/personal-site.md">Case study</a> · <a href="https://charlesbingaman.com">Live</a></p>
 </td>
 </tr>
 <tr>
@@ -69,7 +79,7 @@ I design and build software with AI in it, and I set the limits that decide what
 
 ## How I work
 
-- **People keep the last word.** In PayUp, Claude can file an expense but cannot settle a debt. On my website it can edit a draft but cannot publish it.
+- **People keep the last word.** In PayUp, Claude can file an expense but cannot settle a debt. On my personal site it can edit a draft but cannot publish it.
 - **Data stays close.** Clickstop does all of its work on the Mac. Vero does use cloud models, so fixed rules hold back passports and tax forms before any model sees a file.
 - **The rules have tests.** One of PayUp's tests fails if any of Claude's tools could settle a debt.
 - **Demo data is labeled,** and each case study lists what I have not proven.

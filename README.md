@@ -32,9 +32,9 @@ I design and build software with AI in it, and I set the limits that decide what
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Clickstop</a></h3>
 <p>The whole photo studio on one Mac.</p>
-<p>A 45 MP photo on screen in 5 ms. More than 580 tests.</p>
+<p>The next full-size 45 MP photo in about 32 ms. More than 830 tests.</p>
 <p><sub>Swift · SwiftUI · Apple on-device models</sub></p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://charlesbingaman.github.io/clickstop/">Website</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md"><img src="img/covers/firstcall.jpg" width="100%" alt="A practice call scored 86, above a blue call-center headset"></a>

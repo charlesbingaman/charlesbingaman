@@ -1,10 +1,18 @@
 # Charles Bingaman
 
-I design and build software with AI in it, and I set the limits that decide what the AI may do. I am a master's student at MIT Sloan and HEC Paris, with internships in strategy at CVA and Advancy and in finance at Schneider Electric.
+I design and build software with AI in it, and I set the limits that decide what the AI may do. I am a master's student at MIT Sloan and HEC Paris (graduating June 2027), with a background in private equity and industrial M&A strategy, and in corporate finance.
 
-[charlesbingaman.com](https://charlesbingaman.com) · [Photography](https://charlesbingaman.com/photography) · [All case studies](https://github.com/charlesbingaman/portfolio)
+[charlesbingaman.com](https://charlesbingaman.com) · [LinkedIn](https://linkedin.com/in/charlesbingaman/) · [Email](mailto:cbing@mit.edu) · [Photography](https://charlesbingaman.com/photography) · [All case studies](https://github.com/charlesbingaman/portfolio)
 
-## Selected work
+## How I work
+
+- **People keep the last word.** In PayUp, Claude can file an expense but cannot settle a debt. On my personal site it can edit a draft but cannot publish it.
+- **Data stays close.** Clickstop does all of its work on the Mac. Vero does use cloud models, so fixed rules hold back passports and tax forms before any model sees a file.
+- **The rules have tests.** One of PayUp's tests fails if any of Claude's tools could settle a debt.
+- **Demo data is labeled,** and each case study lists what I have not proven.
+- **I build with Claude Code.** I decide what to make, how it should behave and when it is good enough to ship.
+
+## Featured work
 
 <table>
 <tr>
@@ -14,6 +22,8 @@ I design and build software with AI in it, and I set the limits that decide what
 <td width="50%" valign="middle">
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md">PayUp</a></h3>
 <p>Splits the bill, tip included.</p>
+<p>162 currencies and 5 languages. 85 merged pull requests in 25 active days.</p>
+<p><sub>TypeScript · Next.js · Postgres · Claude API</sub></p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/payup.md">Case study</a> · <a href="https://yopayup.com">Live</a></p>
 </td>
 </tr>
@@ -22,65 +32,46 @@ I design and build software with AI in it, and I set the limits that decide what
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Clickstop</a></h3>
 <p>The whole photo studio on one Mac.</p>
+<p>A 45 MP photo on screen in 5 ms. More than 580 tests.</p>
+<p><sub>Swift · SwiftUI · Apple on-device models</sub></p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md"><img src="img/covers/firstcall.jpg" width="100%" alt="A practice call scored 86, above a blue call-center headset"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">FirstCall</a></h3>
 <p>Practice for hard customer calls.</p>
+<p>Includes a business case for fewer hand-offs, on invented data.</p>
+<p><sub>JavaScript · Node · Postgres · Claude API</sub></p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">Case study</a> · <a href="https://firstcall-psi.vercel.app">Live demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md"><img src="img/covers/vero.jpg" width="100%" alt="The app's daily page above an open file drawer labelled Vero"></a>
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md">Vero</a></h3>
-<p>A private archive my AI agents can read.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md">Case study</a> · <a href="https://myown.life">Live, private</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md"><img src="img/covers/kindred.jpg" width="100%" alt="A volunteer start page with suggested shifts, above an enamel medal"></a>
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md">Kindred</a></h3>
-<p>Train once, volunteer at several charities.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md">Case study</a> · <a href="https://kindred-seven-gold.vercel.app">Live demo</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md"><img src="img/covers/photo-site.jpg" width="100%" alt="A photo library showing a day on the Normandy coast, above a light table with prints and a loupe"></a>
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">Photo library</a></h3>
-<p>Finds, maps and delivers my photos.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md">Case study</a> · <a href="https://charlesbingaman.com/photography">Live</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/personal-site.md"><img src="img/covers/personal-site.jpg" width="100%" alt="The home page split into On the clock and Off the clock, above a landscape of cut paper"></a>
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/personal-site.md">Personal site</a></h3>
-<p>Who I am, in one scroll.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/personal-site.md">Case study</a> · <a href="https://charlesbingaman.com">Live</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md"><img src="img/covers/hackathon-template.jpg" width="100%" alt="A dark app screen above a tray of machined blue blocks"></a>
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md">Hackathon template</a></h3>
-<p>A safe start for a group app.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md">Case study</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md"><img src="img/covers/whatsthemove.jpg" width="100%" alt="A group plan with votes above a night model of central Boston"></a>
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md">What's the Move Boston</a></h3>
-<p>Decide what to do tonight.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md">Case study</a> · <a href="https://whatsthemoveboston.com">Live demo</a></p>
 </td>
 </tr>
 </table>
 
+
 <sub>The screens are the real apps, with demo data or my own photos. The objects under them are 3D renders. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
 
-## How I work
+## More projects
 
-- **People keep the last word.** In PayUp, Claude can file an expense but cannot settle a debt. On my personal site it can edit a draft but cannot publish it.
-- **Data stays close.** Clickstop does all of its work on the Mac. Vero does use cloud models, so fixed rules hold back passports and tax forms before any model sees a file.
-- **The rules have tests.** One of PayUp's tests fails if any of Claude's tools could settle a debt.
-- **Demo data is labeled,** and each case study lists what I have not proven.
-- **I build with Claude Code.** I decide what to make, how it should behave and when it is good enough to ship.
+| Project | What it does, and one proof point | Stack |
+|---|---|---|
+| **[Vero](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/vero.md)** · [Live, private](https://myown.life) | A private archive my AI agents can read. Fixed rules keep passports and tax forms away from every AI model. | TypeScript, pgvector, MCP |
+| **[Photo library](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/photo-site.md)** · [Live](https://charlesbingaman.com/photography) | Finds, maps and delivers my photos. 69% of automatic crops land close to a hand-placed point, against 18% for centre crops. | TypeScript, Next.js, Postgres |
+| **[Kindred](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/kindred.md)** · [Demo](https://kindred-seven-gold.vercel.app) | Train once, volunteer at several charities. Built in two days, with 208 automated tests. | Next.js, Postgres, Claude API |
+| **[What's the Move Boston](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/whatsthemove.md)** · [Demo](https://whatsthemoveboston.com) | Decide what to do tonight. Team of eight, live in a 90-minute hackathon. I built the base app and group voting. | JavaScript, Node, Vercel |
+| **[Hackathon template](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/hackathon-template.md)** | A safe start for a group app. Failing pushes are reverted automatically. | JavaScript, Postgres, GitHub Actions |
+| **[Personal site](https://github.com/charlesbingaman/portfolio/blob/main/case-studies/personal-site.md)** · [Live](https://charlesbingaman.com) | Who I am, in one scroll. The build stops if a private photo or exact location slips in. | TypeScript, Astro, WebGL |
+
+## Background
+
+| Where | What I did |
+|---|---|
+| **Corporate Value Associates**, strategy intern, 2026 | Built a firewall that enforces client confidentiality on the firm's internal AI platform, and drafted healthcare proposals. |
+| **Advancy**, strategy intern (PE and industrial M&A), 2026 | Screened 350+ specialty chemicals assets and built a weighted acquisition screening framework. |
+| **Schneider Electric**, corporate finance intern, 2025 | Built the finance backbone and first data pipeline for a 13-entity EV charging and energy storage joint venture. |
+| **LVMH**, student consultant, 2024 | Won the pitch competition with a working AI tool for digital reputation management. |
+| **Bingaman Media Global**, founder, since 2018 | Scaled a media business across 5 countries. |
+
+**Education:** MIT Sloan, MS in Management Studies · HEC Paris, Master in Management · NYU Shanghai, BS in Business and Finance, on a merit scholarship.<br>
+**At MIT Sloan:** MSMS representative in the Student Senate.<br>
+**Languages:** English (native), German (C1), Mandarin (B2), French (B2), Spanish (B1).<br>
+**Off the clock:** photography, sailing, ice hockey and rowing.

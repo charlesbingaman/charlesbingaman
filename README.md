@@ -22,7 +22,7 @@ I design and build software with AI in it, and I set the limits that decide what
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Clickstop</a></h3>
 <p>The whole photo studio on one Mac.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://charlesbingaman.github.io/clickstop/">Website</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md"><img src="img/covers/firstcall.jpg" width="100%" alt="A practice call scored 86, above a blue call-center headset"></a>

@@ -30,8 +30,8 @@ I design and build software with AI in it, and I set the limits that decide what
 <tr>
 <td width="50%" valign="middle">
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">SingBing</a></h3>
-<p>A Mac music player that plays in color.</p>
-<p>Splits a song into voice, drums, bass and the rest, on the Mac. Nearly 490 tests.</p>
+<p>The ultimate home for your music collection, on the Mac.</p>
+<p>Splits a song into voice, drums, bass and the rest. Nearly 490 tests.</p>
 <p><sub>Swift 6 · SwiftUI · Metal · MusicKit</sub></p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">Case study</a> · <a href="https://github.com/charlesbingaman/SingBing">Code</a></p>
 </td>

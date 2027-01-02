@@ -24,7 +24,7 @@ I design and build software with AI in it, and I set the limits that decide what
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">Case study</a> · <a href="https://github.com/charlesbingaman/SingBing">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md"><img src="img/covers/singbing.jpg" width="100%" alt="SingBing playing Fast Car by Tracy Chapman over blue and amber halftone dots, above a glockenspiel with glowing glass bars"></a>
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md"><img src="img/covers/singbing.jpg" width="100%" alt="SingBing playing Amazing Grace with its lyrics over blue halftone dots, above a glockenspiel with glowing glass bars"></a>
 </td>
 </tr>
 <tr>

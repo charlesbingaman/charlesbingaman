@@ -18,6 +18,16 @@ I design and build software with AI in it, and I set the limits that decide what
 </td>
 </tr>
 <tr>
+<td width="50%" valign="middle">
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">SingBing</a></h3>
+<p>A Mac music player that plays in color.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">Case study</a> · <a href="https://github.com/charlesbingaman/SingBing">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md"><img src="img/covers/singbing.jpg" width="100%" alt="SingBing playing Amazing Grace with its lyrics over blue halftone dots, above a glockenspiel with glowing glass bars"></a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Clickstop</a></h3>
@@ -75,7 +85,7 @@ I design and build software with AI in it, and I set the limits that decide what
 </tr>
 </table>
 
-<sub>The screens are the real apps, with demo data or my own photos. The objects under them are 3D renders. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
+<sub>The screens are the real apps, with demo data, real songs or my own photos. The objects under them are 3D renders. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</sub>
 
 ## How I work
 

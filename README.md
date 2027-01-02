@@ -20,7 +20,7 @@ I design and build software with AI in it, and I set the limits that decide what
 <tr>
 <td width="50%" valign="middle">
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">SingBing</a></h3>
-<p>A Mac music player that plays in color.</p>
+<p>An advanced home for your music collection, on the Mac.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">Case study</a> · <a href="https://github.com/charlesbingaman/SingBing">Code</a></p>
 </td>
 <td width="50%" valign="top">

@@ -19,26 +19,26 @@ I design and build software with AI in it, and I set the limits that decide what
 </tr>
 <tr>
 <td width="50%" valign="middle">
-<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">SingBing</a></h3>
-<p>The ultimate home for your music collection, on the Mac.</p>
-<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">Case study</a> · <a href="https://github.com/charlesbingaman/SingBing">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md"><img src="img/covers/singbing.jpg" width="100%" alt="SingBing playing Amazing Grace with its lyrics over blue halftone dots, above a glockenspiel with glowing glass bars"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Clickstop</a></h3>
 <p>The whole photo studio on one Mac.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md">Case study</a> · <a href="https://charlesbingaman.github.io/clickstop/">Website</a> · <a href="https://github.com/charlesbingaman/clickstop">Code</a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/clickstop.md"><img src="img/covers/clickstop.jpg" width="100%" alt="Clickstop's shooting screen above a machined aluminum lens ring"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md"><img src="img/covers/firstcall.jpg" width="100%" alt="A practice call scored 86, above a blue call-center headset"></a>
 <h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">FirstCall</a></h3>
 <p>Practice for hard customer calls.</p>
 <p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/firstcall.md">Case study</a> · <a href="https://firstcall-psi.vercel.app">Live demo</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md"><img src="img/covers/singbing.jpg" width="100%" alt="SingBing playing Amazing Grace with its lyrics over blue halftone dots, above a glockenspiel with glowing glass bars"></a>
+<h3><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">SingBing</a></h3>
+<p>The ultimate home for your music collection, on the Mac.</p>
+<p><a href="https://github.com/charlesbingaman/portfolio/blob/main/case-studies/singbing.md">Case study</a> · <a href="https://github.com/charlesbingaman/SingBing">Code</a></p>
 </td>
 </tr>
 <tr>
